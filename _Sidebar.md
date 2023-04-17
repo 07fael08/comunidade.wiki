@@ -1,0 +1,3 @@
+![Picsart_23-04-16_14-12-12-681](https://user-images.githubusercontent.com/127799794/232353503-4fd3b330-1601-4660-97c8-ee0b003cf2c4.png)
+
+O comunidade é o servidor bem organizado, divertido, etc...
